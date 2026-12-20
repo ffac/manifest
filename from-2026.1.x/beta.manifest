@@ -347,3 +347,5 @@ raspberry-pi-4-model-b-rev-1.2 v2026.1-0 12134b63988fc658aa023050317421d07878de5
 raspberry-pi-4-model-b-rev-1.4 v2026.1-0 12134b63988fc658aa023050317421d07878de5ff631bed0e3d44597bacca035 19021702 gluon-ffac-v2026.1-0-raspberrypi-4-model-b-sysupgrade.img.gz
 raspberry-pi-4-model-b-rev-1.5 v2026.1-0 12134b63988fc658aa023050317421d07878de5ff631bed0e3d44597bacca035 19021702 gluon-ffac-v2026.1-0-raspberrypi-4-model-b-sysupgrade.img.gz
 google-wifi-gale v2026.1-0 ddf0cd1426a300d5c02d153637717ee83e8a67cec386256ca6114593c22e149c 12237883 gluon-ffac-v2026.1-0-google-wifi-gale-sysupgrade.bin
+---
+6c10d622fa35957e45a8f5dd4b52890ba5d69dcc5465a57050c24891f136d10470eb5bce03979983bcef18dd8327861fe7f124c23327de83a1db49d420e02d09
